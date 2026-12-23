@@ -4,9 +4,26 @@
   "description": "Generates color from any string or any object",
   "main": "index.js",
   "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "require": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "test": "mocha test",
-    "test:types": "tsc --noEmit --strict --module commonjs test/types.ts"
+    "test:types": "tsc --noEmit --strict --module commonjs test/types.ts",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "repository": {
     "type": "git",
@@ -21,9 +38,12 @@
   "author": "Bartłomiej Pasik",
   "license": "MIT",
   "devDependencies": {
+    "@eslint/js": "^9.0.0",
     "chai": "^4.2.0",
+    "eslint": "^9.0.0",
     "gh-pages": "^3.1.0",
     "mocha": "^11.0.0",
+    "prettier": "^3.0.0",
     "typescript": "^7.1.2"
   },
   "dependencies": {
