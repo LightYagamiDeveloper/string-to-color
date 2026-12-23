@@ -1,3 +1,5 @@
+> **Standalone maintenance copy** of [Gustu/string-to-color](https://github.com/Gustu/string-to-color), originally created by Bartlomiej Pasik. This copy keeps the complete upstream history and the original MIT license (see `LICENSE`); it is not affiliated with the original author. Upstream had no commit since July 2021 while TypeScript interop and test-tooling issues remained open. Fixes are documented in the commit log.
+
 # String to color
 
 ![Alt text](/assets/img.png?raw=true "Sample")
