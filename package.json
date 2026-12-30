@@ -38,7 +38,7 @@
   "author": "Bartłomiej Pasik",
   "license": "MIT",
   "devDependencies": {
-    "@eslint/js": "^9.0.0",
+    "@eslint/js": "^10.0.1",
     "chai": "^6.3.0",
     "eslint": "^9.0.0",
     "gh-pages": "^6.3.0",
