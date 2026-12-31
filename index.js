@@ -58,11 +58,10 @@ function generateColor(text) {
   if (colors.length > 0) mixed = mixColors(colors);
   let b = 1;
   let d = 0;
-  let f = 1;
   for (let i = 0; i < text.length; i++) {
     const code = text[i].charCodeAt(0);
     if (code > d) d = code;
-    f = parseInt(SEED / d);
+    const f = parseInt(SEED / d);
     b = (b + code * f * FACTOR) % SEED;
   }
   let hex = ((b * text.length) % SEED).toString(16);
